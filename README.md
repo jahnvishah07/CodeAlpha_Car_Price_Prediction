@@ -73,19 +73,6 @@ Algorithm Used:
 - Root Mean Squared Error (RMSE)
 
 ---
-
-## Project Structure
-
-```
-CodeAlpha_Car_Price_Prediction/
-│
-├── car data.csv
-├── Car_Price_Cleaned.csv
-├── Car_Price_Prediction.ipynb
-├── car_price_model.pkl
-└── README.md
-```
-
 ---
 
 ## Conclusion
